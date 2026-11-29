@@ -55,12 +55,16 @@ class StudyNote:
         print(self.title)
         print(self.content)
 
-note1 = StudyNote("클래스", "객체를 만드는 설계도")
-note2 = StudyNote("객체", "클래스로 생성한 실체")
 
-note1.show()
-note2.show()
-```
+notes = [
+    StudyNote("클래스", "객체를 만들기 위한 설계도"),
+    StudyNote("캡슐화", "객체의 내부 정보 관리"),
+    StudyNote("객체의 협력", "객체 간 역할 분담"),
+    StudyNote("상속", "기존 클래스의 기능 재사용")
+]
+
+for note in notes:
+    note.show()
 
 ### 실행 결과
 
