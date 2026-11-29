@@ -6,22 +6,20 @@ My GitHub Profile
 
 About Me
 
-전공: 수학
+University: Hankuk University of Foreign Studies
 
-관심 분야: 수학, 프로그래밍, 인공지능
+Major: Mathematics
 
-공부중인 언어: Java, Python
+Interests: Mathematics, Programming
 
 Currently Learning
 
-Object-Oriented Programming
+Python
 
-Classes and Objects
+Java
+
+Object-Oriented Programming
 
 My Goal
 
-수학적 사고와 프로그래밍 지식을 결합하여 다양한 문제를 해결하는 능력을 기르고자 합니다.
-
-Personal Website
-
-https://disturb13-colab.github.io
+수학적 사고력을 바탕으로 프로그래밍 능력을 향상시키고 다양한 문제를 해결하는 능력을 기르고자 합니다.
