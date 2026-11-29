@@ -1,6 +1,3 @@
-# LSJ03.github.io
-My GitHub Profile
-
 # My Portfolio
 
 객체지향 프로그래밍 수업 과제로 제작한
