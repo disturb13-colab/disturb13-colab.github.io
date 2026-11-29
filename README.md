@@ -1,25 +1,18 @@
 # LSJ03.github.io
 My GitHub Profile
-안녕하세요!
 
-한국외국어대학교 수학과에 재학 중인 학생입니다.
+# My Portfolio
 
-About Me
+객체지향 프로그래밍 수업 과제로 제작한
+개인 포트폴리오 홈페이지입니다.
 
-University: Hankuk University of Foreign Studies
+## Contents
 
-Major: Mathematics
+- 자기소개 및 관심 분야
+- 객체지향 프로그래밍 학습 내용
+- Python 실습 코드 및 실행 결과
+- 학습 목표
 
-Interests: Mathematics, Programming
+## Files
 
-Currently Learning
-
-Python
-
-Java
-
-Object-Oriented Programming
-
-My Goal
-
-수학적 사고력을 바탕으로 프로그래밍 능력을 향상시키고 다양한 문제를 해결하는 능력을 기르고자 합니다.
+- index.md: 개인 포트폴리오 페이지
